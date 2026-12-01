@@ -16,7 +16,10 @@ Currently paused (and I can't access my nsec)
 ### X (formerly Twitter), Instagram
 Account deleted. I’ve lost interest in social media because I can't stand being at the mercy of recommendation algorithms.
 
-### Facebook, Linkedin, etc.
+### Facebook
+Account deletion is buried under a fucking awful UI, so I locked it down instead: 100-character password, passkey, and 2FA.
+
+### LinkedIn, etc.
 Hardly use these platforms anymore. However, I have to keep my accounts active for occasional work-related messages. Network effects suck. Thanks a lot, capitalism.
 
 ## In the end 
